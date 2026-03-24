@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: black;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 350px;
+  margin: auto;
+  border: 1px solid #717377;
+  padding: 15px;
+  border-radius: 15px;
+  background: transparent;
+}
+
+.result {
+  width: 100%;
+  height: 80px;
+  margin-bottom: 12px;
+  text-align: right;
+}
+
+#res {
+  height: 100%;
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: right;
+  color: white;
+  outline: none;
+  font-size: 32px;
+  overflow: hidden;
+}
+
+input::placeholder {
+  color: white;
+}
+
+.line {
+  border: none;
+  height: 1px;
+  background-color: #3e3e3f;
+}
+
+.calculator {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  background-color: #0d0d0e;
+  color: white;
+  font-size: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+.btn:active {
+  outline: none;
+}
+.btn:active {
+  transform: scale(0.95);
+  background-color: #2a2a2c;
+}
+#AC {
+  color: rgb(236, 60, 60);
+}
+
+#EQ {
+  background-color: #4c4d50;
+}
+
+#DOT {
+  font-weight: 600;
+}
+
+
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 100dvh;
+  }
+
+  .container {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .result {
+    height: 30dvh;
+    padding: 15px 15px 0;
+  }
+
+  #res {
+    font-size: 36px;
+  }
+
+  .line {
+    margin: 0 15px;
+  }
+
+  .calculator {
+    flex: 1;
+    padding: 15px;
+    gap: 8px;
+    align-content: stretch;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    font-size: 28px;
+  }
+}
